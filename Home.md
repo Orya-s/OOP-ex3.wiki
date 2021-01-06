@@ -6,3 +6,5 @@ You can read about the algorithms [here](https://github.com/Orya-s/OOP-ex3/wiki/
 
 Example of a graph with 25 nodes and edges:
 ![pic](https://github.com/Orya-s/OOP-ex3/blob/master/data/25.png)
+
+Written by: Asahel Cohen and Orya Spiegel
