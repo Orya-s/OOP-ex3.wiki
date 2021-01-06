@@ -10,8 +10,29 @@ The functions we compared are:
 ### This are the results we got:
 Graph with 100 nodes and 100 edges:
 
+![100pic](https://github.com/Orya-s/OOP-ex3/blob/master/data/100.jpg)
+<br />
+<br />
 
-We compared the functions with Lenovo Yoga C930 12GB RAM 256SSD i7 processor
+Graph with 10000 nodes and 10000 edges:
+
+![10000pic](https://github.com/Orya-s/OOP-ex3/blob/master/data/10000.jpg)
+<br />
+<br />
+
+Graph with 100000 nodes and 100000 edges:
+
+![100000pic](https://github.com/Orya-s/OOP-ex3/blob/master/data/100000.jpg)
+<br />
+<br />
+
+Graph with 1000000 nodes and 1000000 edges:
+
+![1000000pic](https://github.com/Orya-s/OOP-ex3/blob/master/data/1000000.jpg)
+<br />
+<br />
+
+We compared the functions with Lenovo Yoga C930, 12GB RAM, 256SSD, i7 processor, 4 processor count.
 
 
 
