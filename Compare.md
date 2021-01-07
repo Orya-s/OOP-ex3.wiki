@@ -17,10 +17,12 @@ done with our Python code. The function "connected component" does not exist on 
 ![100pic](https://github.com/Orya-s/OOP-ex3/blob/master/data/100t.png) ![100pic](https://github.com/Orya-s/OOP-ex3/blob/master/data/100g.png)
 <br />
 <br />
+<br />
 
 # Graph with 10000 nodes and 10000 edges:
 
 ![10000pic](https://github.com/Orya-s/OOP-ex3/blob/master/data/10000t.png) ![10000pic](https://github.com/Orya-s/OOP-ex3/blob/master/data/10000g.png)
+<br />
 <br />
 <br />
 
@@ -29,10 +31,12 @@ done with our Python code. The function "connected component" does not exist on 
 ![100000pic](https://github.com/Orya-s/OOP-ex3/blob/master/data/100000g.png) ![100000pic](https://github.com/Orya-s/OOP-ex3/blob/master/data/100000t.png)
 <br />
 <br />
+<br />
 
 # Graph with 1000000 nodes and 1000000 edges:
 
 ![1000000pic](https://github.com/Orya-s/OOP-ex3/blob/master/data/1000000g.png) ![1000000pic](https://github.com/Orya-s/OOP-ex3/blob/master/data/1000000t.png)
+<br />
 <br />
 <br />
 
