@@ -1,8 +1,8 @@
 
-•	**NodeData**- representing a vertex in the graph.
-•	**DiGraph**- implementing GraphInterface- representing a directed weighted graph.
-•	**GraphAlgo**-  implementing GraphAlgoInterface interface.
-•	**paintGraph**- implementing the painting of the graph.
+•	**NodeData**- representing a vertex in the graph.  <br />
+•	**DiGraph**- implementing GraphInterface- representing a directed weighted graph.  <br />
+•	**GraphAlgo**-  implementing GraphAlgoInterface interface.  <br />
+•	**paintGraph**- implementing the painting of the graph.  <br />
 
 [[https://github.com/Orya-s/OOP-ex2/blob/master/data/shortest-path.png]]
 
