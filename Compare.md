@@ -7,7 +7,9 @@ The functions we compared are:
 - connected_component(id1)
 - connected_components()
 
-### This are the results we got: (time measured in seconds)
+We made the comparison on 4 different graphs, which we generated randomly and saved as json files, according to the size that was requested in the instructions in the course's github (100, 10^4, 10^5, 10^6). (We made this comparison before the instructions were updated that it needs to be done on the json files that were added to the Moodle).    
+
+### This are the results we got: (time measured in seconds) <br />
 Graph with 100 nodes and 100 edges:
 
 ![100pic](https://github.com/Orya-s/OOP-ex3/blob/master/data/100.jpg)
