@@ -39,4 +39,10 @@ Removing a node from the graph takes approximately O(n) (|V|=n). First we iterat
 
 **plotGraph** class is using the matplotlib.pyplot library to present the nodes and edges of the graph.  <br />
  Drawing the graph with two functions- drawNodes() and drawEdges() .
+
+An example for a graph with 100 nodes and 75 edges:
+![pic](https://github.com/Orya-s/OOP-ex3/blob/master/data/100_75.png)
+
+An example for a graph with 1000000 nodes and 333333 edges:
+![pic](https://github.com/Orya-s/OOP-ex3/blob/master/data/1000000_333333%20.png)
  
