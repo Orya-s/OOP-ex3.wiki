@@ -37,6 +37,6 @@ Removing a node from the graph takes approximately O(n) (|V|=n). First we iterat
   Plots the graph with the paintGraph class. If the nodes have a position, the nodes will be placed there. Otherwise, they will be placed in a random 
   but elegant manner.
 
-**plotGraph** class is using the matplotlib.pyplot library to present the nodes and edges of the graph.
+**plotGraph** class is using the matplotlib.pyplot library to present the nodes and edges of the graph.  <br />
  Drawing the graph with two functions- drawNodes() and drawEdges() .
  
