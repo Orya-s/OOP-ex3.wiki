@@ -7,17 +7,14 @@ The functions we compared are:
 - connected_component(id1)
 - connected_components()
 
-We made the comparison on 4 different graphs, which we generated randomly and saved as json files, according to the size that was requested in the instructions in the course's github (100, 10^4, 10^5, 10^6). <br /> (We made this comparisons before the instructions were updated that it needs to be done on the json files that were added to the Moodle. We got an approval that this is okay). <br />
+We made the comparison on 4 different graphs, which we generated randomly and saved as json files, according to the size that was requested in the instructions in the course's github (100, 10^4, 10^5, 10^6). <br /> (We made this comparisons before the instructions were updated that it needs to be done on the json files that were added to the Moodle. We got an approval that this is okay). <br /> 
 Notice: The load function from NetworkX did not work on our json files, so the load was 
-done with our Python code. The function "connected component" does not exist on NetworkX so it has no times.  
+done with our Python code. The function "connected component" does not exist on NetworkX for a directed graph so it has no times.  
 
 ### This are the results we got: (time measured in seconds) <br />
 # Graph with 100 nodes and 100 edges:
 
-![100pic](https://github.com/Orya-s/OOP-ex3/blob/master/data/100t.png)
-<br />
-<br />
-![100pic](https://github.com/Orya-s/OOP-ex3/blob/master/data/100g.png)
+![100pic](https://github.com/Orya-s/OOP-ex3/blob/master/data/100t.png) ![100pic](https://github.com/Orya-s/OOP-ex3/blob/master/data/100g.png)
 <br />
 <br />
 
