@@ -7,7 +7,7 @@ The functions we compared are:
 - connected_component(id1)
 - connected_components()
 
-### This are the results we got:
+### This are the results we got: (time measured in seconds)
 Graph with 100 nodes and 100 edges:
 
 ![100pic](https://github.com/Orya-s/OOP-ex3/blob/master/data/100.jpg)
